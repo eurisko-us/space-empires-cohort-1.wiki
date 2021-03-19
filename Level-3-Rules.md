@@ -28,9 +28,9 @@ game_state = {
     'winner': None,
     'players': {
         1: {'cp': 9,
-            'homeworld': {'coords': (3,0), 'type': 'Homeworld', 'hits_left': 2, 'turn_created': 1},
+            'homeworld': {'coords': (3,0), 'type': 'Homeworld', 'hits_left': 2, 'turn_created': 0},
             'units': [
-                {'coords': (5,3), 'type': 'Scout', 'num': 1, 'hits_left': 1, 'turn_created': 1,
+                {'coords': (5,3), 'type': 'Scout', 'num': 1, 'hits_left': 1, 'turn_created': 0,
                     'technology': {
                         'attack': 1,
                         'defense': 0,
@@ -48,16 +48,16 @@ game_state = {
             'technology': {'attack': 1, 'defense': 0, 'movement': 3, 'shipsize': 1}
         },
         2: {'cp': 15,
-            'homeworld': {'coords': (3,6), 'type': 'Homeworld', 'hits_left': 3, 'turn_created': 1},
+            'homeworld': {'coords': (3,6), 'type': 'Homeworld', 'hits_left': 3, 'turn_created': 0},
             'units': [
-                {'coords': (1,2), 'type': 'Scout', 'num': 1, 'hits_left': 1, 'turn_created': 1,
+                {'coords': (1,2), 'type': 'Scout', 'num': 1, 'hits_left': 1, 'turn_created': 0,
                     'technology': {
                         'attack': 1,
                         'defense': 0,
                         'movement': 1
                     }
                 },
-                {'coords': (5,3), 'type': 'Scout', 'num': 2, 'hits_left': 1, 'turn_created': 1,
+                {'coords': (5,3), 'type': 'Scout', 'num': 2, 'hits_left': 1, 'turn_created': 0,
                     'technology': {
                         'attack': 1,
                         'defense': 0,
